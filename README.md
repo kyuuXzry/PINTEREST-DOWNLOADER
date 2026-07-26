@@ -32,4 +32,4 @@ Plugin ini memungkinkan bot WhatsApp berbasis Baileys untuk mencari dan mendownl
    ```bash
    npm install axios axios-cookiejar-support tough-cookie
 
-## Note sesuaikan dengan struktur bot kalian
+**Note sesuaikan dengan struktur bot kalian
