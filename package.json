@@ -1,0 +1,21 @@
+{
+  "name": "pinpic-bot-plugin",
+  "version": "1.0.0",
+  "description": "Pinterest image scraper plugin for WhatsApp bot (Baileys) - Supports CJS & ESM",
+  "main": "pinpic.js",
+  "exports": {
+    ".": {
+      "require": "./pinpic.js",
+      "import": "./pinpic.mjs"
+    }
+  },
+  "type": "commonjs",
+  "keywords": ["pinterest", "scraper", "whatsapp-bot", "baileys", "image-downloader"],
+  "author": "Paduka Kyuu",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "axios-cookiejar-support": "^4.0.0",
+    "tough-cookie": "^4.1.3"
+  }
+}
