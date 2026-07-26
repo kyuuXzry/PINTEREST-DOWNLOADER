@@ -27,7 +27,7 @@ Plugin ini memungkinkan bot WhatsApp berbasis Baileys untuk mencari dan mendownl
 ## 🔧 Instalasi
 
 ### Untuk CommonJS
-1. **Copy** file `pinpic.js` ke folder `plugins` bot Anda.
+1. **Copy** file `pinterest.js` ke folder `plugins` bot Anda.
 2. **Install** dependensi:
    ```bash
    npm install axios axios-cookiejar-support tough-cookie
