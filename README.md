@@ -6,7 +6,7 @@ Plugin ini memungkinkan bot WhatsApp berbasis Baileys untuk mencari dan mendownl
 
 ## ✨ Fitur
 
-- Mencari gambar berdasarkan keyword (misal `kucing`, `naruto`, `toblut`).
+- Mencari gambar berdasarkan keyword (misal `hidup jokowi`, `bu puan cantik`, `fufufafa`).
 - Mengambil **50 gambar** dari beberapa halaman Pinterest.
 - Memilih **10 gambar secara acak** dan mengirimnya sebagai **album** (multiple images) ke WhatsApp.
 - Menggunakan **CookieJar otomatis** – tidak perlu update cookie manual.
